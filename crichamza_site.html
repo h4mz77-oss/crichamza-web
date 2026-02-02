@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crichamza | Official Channel Website</title>
+    <link rel="stylesheet" href="index.html">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CRICHAMZA</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to the Crichamza </h1>
+        <p>Check out my latest content and stay updated!</p>
+        <div class="main-video">
+<h2>Latest Shorts </h2>
+    <div class="shorts-grid">
+        <div class="short-card">
+            <iframe 
+                src="https://www.youtube-nocookie.com/embed/DYLN-N4Om8I" 
+                frameborder="0" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        
+        <div class="short-card">
+            <iframe 
+                src="https://www.youtube-nocookie.com/embed/cLcyRaRAyxQ" 
+                frameborder="0" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="short-card">
+            <iframe 
+                src="https://www.youtube-nocookie.com/embed/hlJSGEtKlgM" 
+                frameborder="0" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+<section class="stats-section">
+    <div class="stat-card">
+        <i class="fas fa-users"></i>
+        <h2 class="counter" data-target="286">286</h2>
+        <p>Subscribers</p>
+    </div>
+</section>
+
+  <footer id="about">
+        <p>&copy; 2026 Crichamza. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+<div class="cta-container">
+    <a href="https://youtube.com/@crichamza7?si=TmebMY53oXVWYJfV" class="sub-button">
+        Subscribe to Crichamza
+    </a>
+</div>
+<section
+    
+</section>
+<class="https://www.instagram.com/crichamza7?igsh=MWxrazVka3Fyd2Y1ZA==">
+<h3>Follow Crichamza</h3>
+    <div class="icon-container">
+        <a href="#" class="icon instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="icon 
+    </div>
+  </section>
+ 
+<script>
+    const counters = document.querySelectorAll('.counter');
+    
+    counters.forEach(counter => {
+        counter.innerText = '0';
+        
+        const updateCounter = () => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            
+            // Speed of counting (lower = faster)
+            const increment = target / 100;
+            
+            if (count < target) {
+                counter.innerText = `${Math.ceil(count + increment)}`;
+                setTimeout(updateCounter, 20);
+            } else {
+                counter.innerText = target;
+            }
+        };
+        
+        updateCounter();
+    });
+</script>
+ </body>   </html>
